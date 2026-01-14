@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resgestration Form</title>
+    <title>Resgistration Form</title>
 </head>
 <body>
     <ol type="I">
@@ -68,20 +68,56 @@
         </tr>
 
     </tbody>  
-    </table>
+    </table><br>
     
     
     <body>
-        <form>
-            <label for="">Name</label>
-            <input type="text" name="name" id="nameId"><br><br>
-            <label for="">Email</label>
-            <input type="email" name="email" id="emailId"><br><br>
-            <label for="">Age</label>
-            <input type="number" name="age" id="ageID"><br><br>
-            <input type="submit">
+        <form action="/action_page.php" autocomplete="on">
+            <!--Fieldset used to related data like personal info,education, experience-->
+            <fieldset>
+                <legend>Personal information</legend>
+           
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" required><br><br>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required><br><br>
+            <label for="Bate of birth">Date of birth</label>
+            <input type="date" name="Date of birth" id="date of birth"><br><br>
+            <label for="age">Age</label>
+             <input type="number" name="age" id="age"><br><br>
+             <!--input file used to upload files-->
+             <label for="myfile">Age proof:</label>
+             <input type="file" id="myfile" name="myfile">
+             <!--Radio-used to choose only one option -->
+             <p>Select Gender:</p>
+            <label for="male">Male</label>
+            <input type="radio" name="Gender" id="male" value="Male">
+            <label for="female">Female</label>
+            <input type="radio" name="Gender" id="female" value="Female"> </fieldset>
+            <!-- checkbox-used to choose more than one option-->
+            <p>Which language to learn:</p>
+            <label for="">Python</label>
+            <input type="checkbox" name="Python" id="pythonID" value="Python">
+            <label for="">Java</label>
+            <input type="checkbox" name="java" id="javaID" value="Java">
+            <label for="">R</label>
+            <input type="checkbox" name="R" id="R" value="R"><br><br>
+            <!--select used for dropdown list-->
+            <label for="level">Choose level</label>
+            <select id="level" name="level">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advance">Advance</option>
+            </select><br><br>
+            <button type="button" onclick="alert('you cannot make changes in the form once submitted')">Submit</button>
+            <input type="submit" value="Submit">
+            
 
         </form>
+        <h2>hello</h2>
+        <div>hello</div>
+        <span>hello</span>
+
     </body>
 </body>
 </html>
